@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Warisan Agro for inquiries, partnerships, or to learn more about our Malaysian farming produce.">
+  <title>Contact | Warisan Agro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Warisan <span>Agro</span></div>
+    <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" style="min-height:50vh;">
+    <div>
+      <h1>Get in <span>Touch</span></h1>
+      <p>We'd love to hear from you. Reach out for inquiries, partnerships, or just to say hello.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section">
+    <div class="contact-wrapper">
+      <div>
+        <h2 class="section-title">Send Us a Message</h2>
+        <p class="section-subtitle">Fill in the form and we'll get back to you soon.</p>
+        <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <input type="text" name="subject" placeholder="Subject">
+          <textarea name="message" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formStatus" style="color:var(--green-mid);font-weight:500;display:none;"></p>
+        </form>
+      </div>
+      <div class="contact-info">
+        <h2 class="section-title">Contact Information</h2>
+        <p class="section-subtitle">You can also reach us through the following channels.</p>
+        <div class="contact-info-item">
+          <div class="icon">&#128205;</div>
+          <div>
+            <h4>Address</h4>
+            <p>Lot 123, Jalan Pertanian,<br>Kampung Warisan, 43000<br>Kajang, Selangor, Malaysia</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon">&#128222;</div>
+          <div>
+            <h4>Phone</h4>
+            <p>+60 3-1234 5678</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon">&#128231;</div>
+          <div>
+            <h4>Email</h4>
+            <p>info@warisanagro.com</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon">&#128336;</div>
+          <div>
+            <h4>Business Hours</h4>
+            <p>Monday — Friday: 8:00 AM — 5:00 PM<br>Saturday: 8:00 AM — 12:00 PM<br>Sunday: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p>&copy; 2025 Warisan Agro. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
